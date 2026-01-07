@@ -1,0 +1,5 @@
+﻿#لتخزين التصنيفات
+1,Electronics
+2,Food
+3,Clothes
+
